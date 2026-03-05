@@ -9,7 +9,7 @@
     "dev:api": "npm run dev -w apps/api",
     "dev:web": "npm run dev -w apps/web",
     "dev:mobile": "npm run start -w apps/mobile",
-    "typecheck": "npm run typecheck -ws",
-    "lint": "npm run lint -ws"
+    "build": "npm run build -ws",
+    "typecheck": "npm run typecheck -ws"
   }
 }
